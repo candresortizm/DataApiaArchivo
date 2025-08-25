@@ -1,0 +1,19 @@
+[project]
+name = "web-extract_data"
+version = "0.0.1"
+dependencies = [
+    "uvicorn==0.34.0", # Para ejecutar el servicio
+    "fastapi==0.115.11",
+    "python-dotenv",
+    "pandas",
+    "requests"
+]
+requires-python = ">=3.11"
+authors = [
+  {name = "Andres Ortiz", email = "candresortizm@gmail.com"}
+]
+maintainers = [
+  {name = "Andres Ortiz", email = "candresortizm@gmail.com"}
+]
+description = "Proyecto Para extraer datos de una URL de un API pública"
+readme = "README.md"
